@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #07090d;
+    --gold: #d8b56d;
+    --white: #ffffff;
+    --gray: #b7bbc5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Cairo', sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 20px 5%;
+    background: rgba(7, 9, 13, 0.96);
+    border-bottom: 1px solid #d8b56d55;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span,
+footer span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(90deg, #05070af2, #05070a66),
+        url("https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=2000&q=90")
+        center/cover no-repeat;
+    animation: fadeIn 1.2s ease;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.gold {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 85px);
+    line-height: 1.2;
+    margin: 20px 0;
+    animation: slideUp 1s ease;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.description {
+    color: #e0e0e0;
+    line-height: 2;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background: var(--gold);
+    color: #08090c;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #d8b56d55;
+}
+
+.section {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: clamp(28px, 4vw, 45px);
+    margin: 12px 0;
+}
+
+.section h2 span {
+    color: var(--gold);
+}
+
+.section > p {
+    color: var(--gray);
+    margin-bottom: 20px;
+}
+
+.cars {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: linear-gradient(145deg, #171b23, #0d1016);
+    border: 1px solid #ffffff18;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    transition: 0.35s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 35px #0008;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.04);
+}
+
+.card h3 {
+    font-size: 22px;
+    margin: 20px 10px 8px;
+}
+
+.card p {
+    color: var(--gray);
+    margin: 0 10px 18px;
+}
+
+.card a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #d8b56d55;
+    background: #05070a;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: var(--gray);
+    line-height: 2;
+}
+
+.car-hero {
+    padding: 100px 8%;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, #05070af2, #05070a55),
+        url("https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1800&q=85")
+        center/cover no-repeat;
+}
+
+.car-hero h1 {
+    font-size: clamp(38px, 6vw, 75px);
+}
+
+.car-hero h1 span {
+    color: var(--gold);
+}
+
+.car-info {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.car-info h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.car-info h2 span {
+    color: var(--gold);
+}
+
+.car-info p {
+    color: var(--gray);
+    line-height: 2;
+}
+
+.specs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.spec {
+    padding: 22px;
+    background: #141820;
+    border: 1px solid #ffffff18;
+    border-radius: 7px;
+}
+
+.spec strong {
+    display: block;
+    color: var(--gold);
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+.video-box {
+    margin-top: 30px;
+    padding: 20px;
+    background: #141820;
+    border: 1px solid #d8b56d55;
+    border-radius: 10px;
+}
+
+.video-box iframe,
+.video-box video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 6px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .cars {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .cars,
+    .specs,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 45px 6%;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .card img {
+        height: 220px;
+    }
+}
